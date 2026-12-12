@@ -1,0 +1,4 @@
+.git
+writable/cache/*
+writable/logs/*
+writable/session/*
