@@ -55,7 +55,7 @@
     </div>
     <div class="card-footer bg-white d-flex justify-content-between align-items-center">
         <small class="text-muted">Total: <?= $pager->getTotal() ?> mahasiswa</small>
-        <?= $pager->links('default', 'default_full') ?>
+        <?= $pager->links('default', 'bootstrap') ?>
     </div>
 </div>
 <?= $this->endSection() ?>
